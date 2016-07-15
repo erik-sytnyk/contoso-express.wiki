@@ -6,6 +6,8 @@
 
 Package: "config". There are a few good alternatives like "nconf".
 
+[Github repo](https://github.com/lorenwest/node-config)
+
 ### Usage details 
 
 Configuration files located in /data/config folder. 
@@ -13,10 +15,6 @@ Configuration files located in /data/config folder.
 Default config values are in default.json file, you can override values locally or on the server with local.json file, which is excluded from a git repo, so you will not accidentally commit your local settings.
 
 Configuration wrapped with custom module /server/config.js. That allows to use custom configuration folder location and gives validation and autocomplete.   
-
-### Usefult link
-
-https://github.com/lorenwest/node-config
 
 ## Client side
 
