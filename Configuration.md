@@ -6,7 +6,7 @@
 
 Package: "config". There are a few good alternatives like "nconf".
 
-[Github repo](https://github.com/lorenwest/node-config)
+[Github Repository](https://github.com/lorenwest/node-config)
 
 ### Usage details 
 
