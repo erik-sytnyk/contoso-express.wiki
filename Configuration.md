@@ -23,5 +23,7 @@ Client side does not use that many config values and those values are stored in 
 ## Some config values explained
 
 app.isDevLocal: boolean - specifies if environment is local development (that change number of things: show detailed errors, generate source maps, etc)
+
 app.logErrors: boolean - logs some errors if true (more in error handling)
+
 app.rootUrl: string - full App url, used to generate links in emails, auth and other places
