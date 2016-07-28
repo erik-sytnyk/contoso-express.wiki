@@ -11,7 +11,9 @@
   Use tsconfig.json = checked
 
 * Language & Frameworks / TypeScript / TSLint:
+
   Enable = checked
+
   Configuration File = default value from dropdown
 
 
