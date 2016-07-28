@@ -18,6 +18,18 @@
 
   Configuration File = default value from dropdown
 
+* Exclude directories:
+
+  build
+
+  node_modules
+
+  typings/globals
+
+  typings/modules
+
+  client/typings
+
 ## Create typings link for client
 
 That is required for WS to compile client code into /build/client_full
