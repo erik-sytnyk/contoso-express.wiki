@@ -2,7 +2,7 @@
 
 ## Node version
 
-For time being you need to use Node 6.x, that is required for async/await functionality. If you need to manage different version of node use: [nvm](https://github.com/creationix/nvm) or [nvm-windows](https://github.com/coreybutler/nvm-windows).
+You need to use Node 6.x, that is required for async/await functionality. If you need to manage different version of node use: [nvm](https://github.com/creationix/nvm) or [nvm-windows](https://github.com/coreybutler/nvm-windows).
 
 ## NPM packages
 
@@ -17,30 +17,21 @@ Install packages and typings
 
 ```
 npm install
-typings install
 ``` 
 
-If you do not want to install TypeScript localy create local link
-
-```
-npm link typescript
-```
+That will install npm packages for server and client and install TS typings for the server
 
 ## Build code
 
-Run TypeScript compiler and Webpack
-```
-tsc
-webpack
-```
-or
 ```
 npm run build
 ```
-For developer workflow run TypeScript and Webpack with watch option (in separate terminals)
+
+That will compile server TS code and will create production-ready client side app
+
+For development of client side run
 ```
-tsc -w
-webpack -w
+npm watch
 ```
 ## Database
 
@@ -53,6 +44,7 @@ Specify correct db settings in app configuration. See [config](https://github.co
 Run seed script, which should create initial database
 
 ```
+cd server
 npm run seed
 ```
 
